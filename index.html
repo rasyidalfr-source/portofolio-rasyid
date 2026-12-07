@@ -1,1 +1,333 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryaas Rasyid Al-Fara — Creative Developer & Organizational Leader</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+          colors: {
+            dark: '#09090b',
+            card: '#121216',
+            accent: '#6366f1',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #09090b; color: #f4f4f5; }
+    .glass { background: rgba(18, 18, 22, 0.75); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.08); }
+    .gradient-text { background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 50%, #6366f1 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
 
+  <!-- Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 glass">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-display font-bold text-lg tracking-tight text-white">
+        RYAAS<span class="text-indigo-500">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="#tentang" class="hover:text-white transition">Tentang</a>
+        <a href="#karya" class="hover:text-white transition">Karya & Sistem</a>
+        <a href="#pengalaman" class="hover:text-white transition">Pengalaman</a>
+        <a href="#kontak" class="px-4 py-2 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition">Hubungi Saya</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-zinc-300 hover:text-white focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-sm text-zinc-300 border-t border-white/5 pt-3">
+      <a href="#tentang" class="block hover:text-white">Tentang</a>
+      <a href="#karya" class="block hover:text-white">Karya & Sistem</a>
+      <a href="#pengalaman" class="block hover:text-white">Pengalaman</a>
+      <a href="#kontak" class="block text-indigo-400 font-semibold">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center pt-20 pb-16 px-6 relative overflow-hidden">
+    <div class="absolute top-1/4 -left-32 w-96 h-96 bg-indigo-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute bottom-1/4 -right-32 w-96 h-96 bg-purple-600/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto w-full grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-8 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full glass text-xs font-medium text-indigo-300">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Surakarta, Indonesia • Open for Collaboration
+        </div>
+        <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08] gradient-text">
+          Ryaas Rasyid Al-Fara
+        </h1>
+        <p class="text-lg sm:text-xl text-zinc-400 max-w-2xl leading-relaxed">
+          Creative Web Developer, Organizational Leader, dan Public Speaker. Membangun ekosistem aplikasi web fungsional, otomatisasi sistem organisasi, serta inisiatif sosial-edukatif berdampak.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#karya" class="px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition shadow-lg shadow-indigo-600/25">
+            Lihat Portofolio Karya
+          </a>
+          <a href="#kontak" class="px-6 py-3.5 rounded-xl glass hover:bg-white/10 text-zinc-200 font-semibold text-sm transition">
+            Kirim Pesan
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Card -->
+      <div class="lg:col-span-4">
+        <div class="glass rounded-3xl p-6 space-y-5 relative">
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-display text-2xl font-bold text-white shadow-lg">
+            RR
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-xl text-white">Ryaas Rasyid Al-Fara</h2>
+            <p class="text-sm text-zinc-400">Psikologi — Universitas Tiga Serangkai</p>
+          </div>
+          <div class="space-y-2.5 text-xs text-zinc-300 border-t border-white/10 pt-4">
+            <div class="flex justify-between">
+              <span class="text-zinc-500">Peran Utama</span>
+              <span class="font-medium">Ketua HIMAPSI & Trainer</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-zinc-500">Fokus Teknis</span>
+              <span class="font-medium">Web App, Firebase, Automation</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-zinc-500">Domisili</span>
+              <span class="font-medium">Surakarta, Jawa Tengah</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="py-20 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-1">
+        <p class="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-2">01 / Tentang Saya</p>
+        <h2 class="font-display text-3xl font-bold text-white">Menjembatani Perilaku Manusia & Teknologi</h2>
+      </div>
+      <div class="md:col-span-2 space-y-4 text-zinc-400 leading-relaxed">
+        <p>
+          Berlatar belakang studi Psikologi di Universitas Tiga Serangkai serta aktif memimpin organisasi kemahasiswaan, saya merancang sistem web yang tidak hanya rapi secara teknis, tetapi juga mudah dipahami oleh pengguna nyata.
+        </p>
+        <p>
+          Mulai dari membangun portal pemungutan suara elektronik kampus secara real-time, aplikasi pencatatan kas organisasi terintegrasi cloud, hingga produksi kampanye edukasi kreatif dan manajemen kemitraan acara tingkat kota.
+        </p>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+          <div class="glass p-3.5 rounded-xl text-center">
+            <div class="font-display font-bold text-xl text-white">4+</div>
+            <div class="text-xs text-zinc-400 mt-0.5">Sistem Web Aktif</div>
+          </div>
+          <div class="glass p-3.5 rounded-xl text-center">
+            <div class="font-display font-bold text-xl text-white">3+</div>
+            <div class="text-xs text-zinc-400 mt-0.5">Organisasi & Tim</div>
+          </div>
+          <div class="glass p-3.5 rounded-xl text-center">
+            <div class="font-display font-bold text-xl text-white">PKM</div>
+            <div class="text-xs text-zinc-400 mt-0.5">Riset & VGK 2026</div>
+          </div>
+          <div class="glass p-3.5 rounded-xl text-center">
+            <div class="font-display font-bold text-xl text-white">Solo</div>
+            <div class="text-xs text-zinc-400 mt-0.5">Event & Sponsorship</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Karya & Sistem -->
+  <section id="karya" class="py-20 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-2">02 / Karya Pilihan</p>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">Sistem Web & Proyek Kreatif</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Project 1 -->
+        <article class="glass rounded-2xl p-6 hover:border-indigo-500/40 transition group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs text-zinc-400">
+              <span class="px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-300 font-medium">Full-Stack & Realtime DB</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white group-hover:text-indigo-300 transition">
+              E-Voting & Debate System Pemira TSU
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Portal pemungutan suara mahasiswa secara real-time dengan validasi domain email kampus, visualisasi diagram hasil suara langsung, serta sistem kontrol timer debat kandidat.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-6 text-xs text-zinc-300">
+            <span class="px-2.5 py-1 rounded bg-white/5">Tailwind CSS</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">JavaScript</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">Firebase Realtime DB</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="glass rounded-2xl p-6 hover:border-indigo-500/40 transition group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs text-zinc-400">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 font-medium">Financial Web App</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white group-hover:text-indigo-300 transition">
+              KasHimpunan & Automated Dues Tracker
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Aplikasi manajemen keuangan bendahara organisasi dilengkapi proteksi akses, kompresi foto bukti nota otomatis, rekap saldo real-time, serta ekspor laporan CSV.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-6 text-xs text-zinc-300">
+            <span class="px-2.5 py-1 rounded bg-white/5">Firebase Firestore</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">Google Apps Script</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">HTML5</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="glass rounded-2xl p-6 hover:border-indigo-500/40 transition group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs text-zinc-400">
+              <span class="px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 font-medium">Creative Direction & PKM</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white group-hover:text-indigo-300 transition">
+              Satu Detik yang Mengubah Segalanya (PKM-VGK)
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Produksi video gagasan konstruktif edukasi pencegahan penyalahgunaan narkoba berkolaborasi bersama BNN Surakarta, mulai dari penyusunan konsep hingga sidang evaluasi.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-6 text-xs text-zinc-300">
+            <span class="px-2.5 py-1 rounded bg-white/5">Creative Production</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">Social Campaign</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">BNN Surakarta</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="glass rounded-2xl p-6 hover:border-indigo-500/40 transition group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-xs text-zinc-400">
+              <span class="px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 font-medium">Market & Quantitative Analysis</span>
+              <span>2026</span>
+            </div>
+            <h3 class="font-display text-xl font-bold text-white group-hover:text-indigo-300 transition">
+              Riset Pasar Modal & Manajemen Risiko Portofolio
+            </h3>
+            <p class="text-sm text-zinc-400 leading-relaxed">
+              Analisis teknikal dan eksekusi strategi transaksi pada instrumen saham serta aset digital dalam kompetisi trading nasional dengan catatan 50+ transaksi terukur.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-6 text-xs text-zinc-300">
+            <span class="px-2.5 py-1 rounded bg-white/5">TradingView</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">Risk Management</span>
+            <span class="px-2.5 py-1 rounded bg-white/5">KSPM</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pengalaman -->
+  <section id="pengalaman" class="py-20 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto space-y-10">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-widest text-indigo-400 mb-2">03 / Kepemimpinan & Aktivitas</p>
+        <h2 class="font-display text-3xl font-bold text-white">Pengalaman Organisasi & Komunitas</h2>
+      </div>
+
+      <div class="space-y-4">
+        <div class="glass rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-display font-bold text-lg text-white">Ketua Himpunan Mahasiswa Psikologi (HIMAPSI)</h3>
+            <p class="text-sm text-indigo-400">Universitas Tiga Serangkai</p>
+            <p class="text-sm text-zinc-400 mt-2">Memimpin arah strategis organisasi, mengoordinasikan program kerja kemahasiswaan, serta mendorong digitalisasi tata kelola administrasi himpunan.</p>
+          </div>
+          <span class="text-xs font-medium px-3 py-1.5 rounded-full bg-white/5 text-zinc-300 shrink-0 self-start">2026 — Sekarang</span>
+        </div>
+
+        <div class="glass rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-display font-bold text-lg text-white">Trainer & Public Speaker</h3>
+            <p class="text-sm text-indigo-400">Komunitas Mumpung Jadi Mahasiswa (MJM)</p>
+            <p class="text-sm text-zinc-400 mt-2">Menyampaikan materi pengembangan diri, kepemimpinan situasional, dan komunikasi efektif bagi mahasiswa maupun pelajar di wilayah Surakarta.</p>
+          </div>
+          <span class="text-xs font-medium px-3 py-1.5 rounded-full bg-white/5 text-zinc-300 shrink-0 self-start">2026 — Sekarang</span>
+        </div>
+
+        <div class="glass rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-display font-bold text-lg text-white">Tim Riset Kompetisi & Divisi Sponsorship</h3>
+            <p class="text-sm text-indigo-400">BEM, KSPM & Event Kota Surakarta</p>
+            <p class="text-sm text-zinc-400 mt-2">Meriset skema hibah kompetitif (PKM, P2MW, PPK Ormawa), mengelola kebendaharaan kewirausahaan, serta menjalin kemitraan acara seni dan sosial di Surakarta.</p>
+          </div>
+          <span class="text-xs font-medium px-3 py-1.5 rounded-full bg-white/5 text-zinc-300 shrink-0 self-start">2026 — Sekarang</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak" class="py-20 px-6 border-t border-white/5">
+    <div class="max-w-3xl mx-auto glass rounded-3xl p-8 sm:p-10 space-y-6">
+      <div class="space-y-2 text-center">
+        <p class="text-xs font-semibold uppercase tracking-widest text-indigo-400">04 / Kontak</p>
+        <h2 class="font-display text-3xl font-bold text-white">Mari Berkolaborasi</h2>
+        <p class="text-sm text-zinc-400">Tertarik berdiskusi seputar pengembangan web, manajemen event, atau pelatihan? Kirim pesan langsung melalui formulir di bawah.</p>
+      </div>
+
+      <form id="contactForm" class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <input type="text" id="senderName" required placeholder="Nama Lengkap" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-indigo-500" />
+          <input type="email" id="senderEmail" required placeholder="Alamat Email" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-indigo-500" />
+        </div>
+        <textarea id="senderMessage" rows="4" required placeholder="Tulis pesan atau detail kebutuhan Anda..." class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-indigo-500"></textarea>
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition">
+          Kirim via Email
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-white/5 text-center text-xs text-zinc-500">
+    &copy; 2026 Ryaas Rasyid Al-Fara. Dibangun di Surakarta.
+  </footer>
+
+  <script>
+    // Toggle menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Handler form kirim ke mailto (ganti alamat email tujuan di bawah jika perlu)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('senderName').value);
+      const email = encodeURIComponent(document.getElementById('senderEmail').value);
+      const msg = encodeURIComponent(document.getElementById('senderMessage').value);
+      window.location.href = `mailto:ryaasrasyid@gmail.com?subject=Kolaborasi%20Portofolio%20-%20${name}&body=Dari:%20${name}%20(${email})%0A%0A${msg}`;
+    });
+  </script>
+</body>
+</html>
